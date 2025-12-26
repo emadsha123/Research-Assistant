@@ -1,0 +1,9 @@
+langgraph 
+python-dotenv
+streamlit 
+fastapi
+uvicorn 
+openai 
+pydantic 
+langchain 
+langchain-community
